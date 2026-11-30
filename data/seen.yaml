@@ -1,0 +1,40 @@
+- {repo: affaan-m/ECC, at: '2026-11-30', relevant: true, reason: 极高关注度且持续活跃，为 Claude Code/Codex 等编程 Agent 提供技能、记忆与安全配置，是 harness 工程的代表项目。}
+- {repo: CVHub520/X-AnyLabeling, at: '2026-11-30', relevant: true, reason: 1.1 万星的成熟标注工具，持续集成 SAM、VLM 等新模型，是视觉训练数据准备的代表性工具。}
+- {repo: datalab-to/chandra, at: '2026-11-30', relevant: true, reason: 在 olmOCR 基准领先的前沿文档 OCR 模型，适合高质量文档解析；需注意商用自托管须授权。}
+- {repo: datalab-to/marker, at: '2026-11-30', relevant: true, reason: 文档解析领域头部项目，4 万+ star，基准表现领先，是 RAG 数据入库的常用工具。}
+- {repo: datalab-to/surya, at: '2026-11-30', relevant: true, reason: 成熟且广泛使用的开源文档 OCR/版面/阅读顺序模型，是 RAG 文档解析环节的代表工具。}
+- {repo: datawhalechina/hello-agents, at: '2026-11-30', relevant: true, reason: Datawhale 出品、8.8 万星的高质量教程，从原理讲到框架、记忆和 Agentic RL，学习价值高。}
+- {repo: deeplethe/utopia, at: '2026-11-30', relevant: true, reason: 以双时态知识图谱与本体为底层的可私有部署知识系统，关注度快速上升，契合 GraphRAG 与 Agent 记忆方向。}
+- {repo: deepseek-ai/deepseek-harness, at: '2026-11-30', relevant: true, reason: DeepSeek 官方出品、关注度极高的开源 Agent harness，代表插件化 Agent 架构的新方向。}
+- {repo: DietrichGebert/ponytail, at: '2026-11-30', relevant: true, reason: Extremely popular cross-agent coding skill with published benchmarks; representative of the agent-skills ecosystem.}
+- {repo: EtienneLescot/n8n-as-code, at: '2026-11-30', relevant: true, reason: 为 Agent 提供 n8n 节点 schema、Skills 与 GitOps 同步，是快速上升的 Agent 工具生态项目。}
+- {repo: EvolvingLMMs-Lab/lmms-eval, at: '2026-11-30', relevant: true, reason: 多模态评测的事实标准工具之一，任务和模型覆盖广，持续维护。}
+- {repo: fabio-rovai/open-ontologies, at: '2026-11-30', relevant: true, reason: 'Active Rust OWL/SHACL engine with MCP and Lean-verified reasoning; a distinctive, fast-rising ontology engineering tool.'}
+- {repo: firecrawl/firecrawl, at: '2026-11-30', relevant: true, reason: 星数极高、活跃维护，可作为 MCP server 接入各类 Agent，是 Agent 网页数据获取的主流基础设施。}
+- {repo: gee-community/geemap, at: '2026-11-30', relevant: true, reason: 有 NASA 资助和 JOSS 论文，生态成熟、活跃维护，是 GEE Python 生态的核心库。}
+- {repo: Graphify-Labs/graphify, at: '2026-11-30', relevant: true, reason: 增长很快、影响大，用确定性 AST 构图，是 GraphRAG 用在代码场景的代表项目。}
+- {repo: headroomlabs-ai/headroom, at: '2026-11-30', relevant: true, reason: Star 很多、维护活跃，可以用库、代理或 MCP 方式接入，是上下文工程方向的代表工具。}
+- {repo: HelixDB/helix-foundry, at: '2026-11-30', relevant: true, reason: Open-source Palantir-style ontology builder over HelixDB serving agents via MCP; active and directly on-topic.}
+- {repo: jingyaogong/minimind-v, at: '2026-11-30', relevant: true, reason: 'Popular, actively maintained end-to-end VLM training tutorial with full pretrain/SFT code.'}
+- {repo: jingyi0000/VLM_survey, at: '2026-11-30', relevant: true, reason: 配套 TPAMI 高引综述，持续更新，是 VLM 方向的代表性论文合集。}
+- {repo: langchain-ai/langchain, at: '2026-11-30', relevant: true, reason: 生态最大的 Agent 框架，业界基准级项目。}
+- {repo: mem0ai/mem0, at: '2026-11-30', relevant: true, reason: Agent 记忆方向最有影响力的开源项目之一，基准成绩领先、维护活跃。}
+- {repo: Neywa-Labs/mlx-vlm, at: '2026-11-30', relevant: true, reason: De facto MLX package for running VLMs locally with broad model support and advanced serving features.}
+- {repo: NousResearch/hermes-agent, at: '2026-11-30', relevant: true, reason: 由 Nous Research 出品，影响力很大且活跃维护，支持技能自生成和多端部署，是自主 Agent 的代表项目。}
+- {repo: obss/sahi, at: '2026-11-30', relevant: true, reason: 有论文支撑、长期维护的切片推理库，广泛用于卫星遥感大图小目标检测。}
+- {repo: off-grid-ai/OGAM, at: '2026-11-30', relevant: true, reason: 端侧推理方向的代表性开源应用，集成 LLM、视觉、语音与文生图，维护活跃且关注度上升。}
+- {repo: openbkn-ai/bkn-foundry, at: '2026-11-30', relevant: true, reason: 把本体驱动的业务语义变成可运行的服务，是少见的开源 Ontology 平台，正在快速上升。}
+- {repo: opendataloader-project/opendataloader-pdf, at: '2026-11-30', relevant: true, reason: 3 万+ star 的文档解析工具，基准领先，提供多语言 SDK 与 LangChain 集成，适合 RAG 管线。}
+- {repo: opengeos/Awesome-GEE, at: '2026-11-30', relevant: true, reason: 由 geemap 作者维护的 GEE 资源合集，是遥感云计算入门的权威清单。}
+- {repo: opengeos/geoai, at: '2026-11-30', relevant: true, reason: 'Mature, well-documented package (JOSS paper, QGIS plugin) covering data prep, training and inference for remote sensing.'}
+- {repo: opengeos/RustGIS, at: '2026-11-30', relevant: true, reason: 'Fast-rising, actively developed open-source GIS from opengeos with desktop, web and Python bindings.'}
+- {repo: sacridini/Awesome-Geospatial, at: '2026-11-30', relevant: true, reason: 5.4k 星且持续更新的地理空间资源合集，覆盖遥感、GIS 和深度学习，是该方向的代表性清单。}
+- {repo: satellite-image-deep-learning/datasets, at: '2026-11-30', relevant: true, reason: 遥感深度学习数据集最全面的清单之一，持续维护，便于选型训练与评测数据。}
+- {repo: semantica-agi/semantica, at: '2026-11-30', relevant: true, reason: 结合本体管理、知识图谱、GraphRAG 与决策溯源，关注度快速上升，契合 Ontology 与 Agent 记忆方向。}
+- {repo: Shubhamsaboo/awesome-llm-apps, at: '2026-11-30', relevant: true, reason: 极高影响力且每周更新的 Agent/RAG 示例合集，适合作为工程实践与学习参考。}
+- {repo: stablyai/orca, at: '2026-11-30', relevant: true, reason: 热度极高的编程 Agent 编排平台，支持 Claude Code/Codex 多 worker 并行，代表 AI 编程新形态。}
+- {repo: thedotmack/claude-mem, at: '2026-11-30', relevant: true, reason: 星数极高、迭代活跃，支持多种编程 Agent，是解决 Agent 跨会话失忆问题的代表性工具。}
+- {repo: trustgraph-ai/trustgraph, at: '2026-11-30', relevant: true, reason: 把 RDF/OWL/SHACL 本体与 GraphRAG、Agent 治理结合起来，活跃维护且上升快，和本体方向高度契合。}
+- {repo: unclecode/crawl4ai, at: '2026-11-30', relevant: true, reason: 'Despite cloud-focused README, the repo is the widely adopted Apache-2.0 open-source crawler with huge community traction.'}
+- {repo: wenhwu/awesome-remote-sensing-change-detection, at: '2026-11-30', relevant: true, reason: 遥感变化检测方向最全、持续更新的资料合集之一。}
+- {repo: yuezhiai/jonex, at: '2026-11-30', relevant: true, reason: 端到端企业知识库平台，结合多模态解析、本体和 GraphRAG，正在快速上升，和团队方向高度契合。}
