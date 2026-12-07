@@ -7,18 +7,18 @@ Curated frontier technologies, engineering practices and tools that Origen follo
 
 🌐 Interactive radar with search and filters: **https://origen-ae.github.io/awesome-origen/**
 
-**67** projects: [🔭 Frontier 14](docs/frontier.md) · [📐 Practice 6](docs/practice.md) · [🛠 Tool 47](docs/tool.md) · [🎯 By radar](docs/radar.md)
+**107** projects: [🔭 Frontier 18](docs/frontier.md) · [📐 Practice 11](docs/practice.md) · [🛠 Tool 78](docs/tool.md) · [🎯 By radar](docs/radar.md)
 
 - Kind: 🔭 **Frontier**: Frontier models, research code, paper collections · 📐 **Practice**: Engineering practices, cookbooks, reference implementations, tutorials · 🛠 **Tool**: Ready-to-use frameworks, platforms and libraries
 - Radar: **Adopt** (adopt): Used in our projects; recommended default choice · **Trial** (trial): Worth trying in a real project at small scale · **Assess** (assess): Worth watching and researching; not yet used · **Hold** (hold): No longer recommended (unmaintained, superseded or unsuitable)
 
 ## Contents
 
-- [AI Native](#ai-native) (19) — Agents, LLM application engineering and AI infrastructure
-- [Ontology & Knowledge Graphs](#ontology) (11) — Ontology modeling, semantic web, graph databases, GraphRAG
-- [Vision-Language Models](#vlm) (11) — Multimodal LLMs, vision foundation models, training and evaluation
-- [Remote Sensing & Geospatial](#remote-sensing) (13) — Remote sensing foundation models, intelligent interpretation, geospatial data infrastructure
-- [Knowledge Bases & RAG](#knowledge-base) (13) — RAG engines, document parsing, vector databases, knowledge base apps
+- [AI Native](#ai-native) (32) — Agents, LLM application engineering and AI infrastructure
+- [Ontology & Knowledge Graphs](#ontology) (19) — Ontology modeling, semantic web, graph databases, GraphRAG
+- [Vision-Language Models](#vlm) (15) — Multimodal LLMs, vision foundation models, training and evaluation
+- [Remote Sensing & Geospatial](#remote-sensing) (21) — Remote sensing foundation models, intelligent interpretation, geospatial data infrastructure
+- [Knowledge Bases & RAG](#knowledge-base) (20) — RAG engines, document parsing, vector databases, knowledge base apps
 
 <a id="ai-native"></a>
 
@@ -39,6 +39,11 @@ Curated frontier technologies, engineering practices and tools that Origen follo
 
 | Project | Kind | Radar | Why we care | ⭐ | Last push |
 |---|---|---|---|---|---|
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | 🛠 Tool | Assess | Skills, memory and security harness for coding agents | 317.7k | 2026-12-01 |
+| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | 🛠 Tool | Assess | DeepSeek's official plugin-based open-source agent harness | 291.6k | 2026-12-05 |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 🛠 Tool | Assess | Self-improving autonomous agent with built-in skill learning loop | 268.8k | 2026-12-07 |
+| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 📐 Practice | Assess | Agent skill curbing over-engineering in AI coding agents | 206.0k | 2026-11-22 |
+| [stablyai/orca](https://github.com/stablyai/orca) | 🛠 Tool | Assess | Agent IDE for orchestrating parallel coding agent fleets | 160.2k | 2026-12-07 |
 | [anthropics/claude-code](https://github.com/anthropics/claude-code) | 🛠 Tool | Assess | Terminal AI coding agent with skill / hook / MCP extensibility | 148.2k | 2026-09-26 |
 | [browser-use/browser-use](https://github.com/browser-use/browser-use) | 🛠 Tool | Assess | Lets agents operate a web browser | 116.4k | 2026-09-26 |
 | [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 🛠 Tool | Assess | Open-source autonomous software engineering agent | 89.2k | 2026-09-26 |
@@ -47,13 +52,16 @@ Curated frontier technologies, engineering practices and tools that Origen follo
 
 | Project | Kind | Radar | Why we care | ⭐ | Last push |
 |---|---|---|---|---|---|
+| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 🛠 Tool | Assess | Turns web pages into LLM-ready data for agents | 217.6k | 2026-12-06 |
 | [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) | 🛠 Tool | Assess | Official MCP reference server collection | 90.6k | 2026-09-22 |
+| [EtienneLescot/n8n-as-code](https://github.com/EtienneLescot/n8n-as-code) | 🛠 Tool | Assess | Gives AI agents grounded n8n context and GitOps workflows | 1.7k | 2026-12-05 |
 
 ### LLM App Platforms
 
 | Project | Kind | Radar | Why we care | ⭐ | Last push |
 |---|---|---|---|---|---|
 | [n8n-io/n8n](https://github.com/n8n-io/n8n) | 🛠 Tool | Assess | Workflow automation with built-in AI nodes | 206.0k | 2026-09-26 |
+| [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | 🛠 Tool | Assess | Pioneering autonomous agent project, now self-hostable agent platform | 188.3k | 2026-12-07 |
 | [langgenius/dify](https://github.com/langgenius/dify) | 🛠 Tool | Assess | Visual LLM app / workflow platform | 157.2k | 2026-09-26 |
 
 ### Inference & Serving
@@ -63,11 +71,14 @@ Curated frontier technologies, engineering practices and tools that Origen follo
 | [ollama/ollama](https://github.com/ollama/ollama) | 🛠 Tool | Assess | Run local models with one command | 181.8k | 2026-09-25 |
 | [vllm-project/vllm](https://github.com/vllm-project/vllm) | 🛠 Tool | Assess | High-throughput LLM inference serving | 92.7k | 2026-09-26 |
 | [sgl-project/sglang](https://github.com/sgl-project/sglang) | 🛠 Tool | Assess | High-performance inference, strong structured output | 36.4k | 2026-09-26 |
+| [Neywa-Labs/mlx-vlm](https://github.com/Neywa-Labs/mlx-vlm) | 🛠 Tool | Assess | Local multimodal inference and fine-tuning on Apple Silicon | 6.0k | 2026-12-06 |
+| [off-grid-ai/OGAM](https://github.com/off-grid-ai/OGAM) | 🛠 Tool | Assess | Offline multimodal AI suite running fully on phones and Macs | 3.8k | 2026-12-05 |
 
 ### Observability, Evaluation & Gateways
 
 | Project | Kind | Radar | Why we care | ⭐ | Last push |
 |---|---|---|---|---|---|
+| [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) | 🛠 Tool | Assess | Context compression layer cutting agent token costs | 81.6k | 2026-12-06 |
 | [BerriAI/litellm](https://github.com/BerriAI/litellm) | 🛠 Tool | Assess | Unified gateway for calling many LLM providers | 59.6k | 2026-09-26 |
 | [langfuse/langfuse](https://github.com/langfuse/langfuse) | 🛠 Tool | Assess | LLM tracing, evaluation and prompt management | 35.1k | 2026-09-26 |
 
@@ -75,6 +86,8 @@ Curated frontier technologies, engineering practices and tools that Origen follo
 
 | Project | Kind | Radar | Why we care | ⭐ | Last push |
 |---|---|---|---|---|---|
+| [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | 📐 Practice | Assess | Large runnable collection of agent and RAG app examples | 147.1k | 2026-12-05 |
+| [datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents) | 📐 Practice | Assess | Systematic Chinese tutorial for building agents from scratch | 89.0k | 2026-12-06 |
 | [mlabonne/llm-course](https://github.com/mlabonne/llm-course) | 📐 Practice | Assess | Structured LLM learning roadmap | 83.1k | 2026-02-05 |
 | [dair-ai/Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) | 📐 Practice | Assess | Prompt / context engineering guide | 78.6k | 2026-03-11 |
 | [openai/openai-cookbook](https://github.com/openai/openai-cookbook) | 📐 Practice | Assess | Official OpenAI engineering recipes | 76.2k | 2026-09-26 |
@@ -90,7 +103,10 @@ Curated frontier technologies, engineering practices and tools that Origen follo
 
 | Project | Kind | Radar | Why we care | ⭐ | Last push |
 |---|---|---|---|---|---|
+| [fabio-rovai/open-ontologies](https://github.com/fabio-rovai/open-ontologies) | 🛠 Tool | Assess | Plan, verify and roll back production ontology changes | 3.2k | 2026-12-04 |
 | [RDFLib/rdflib](https://github.com/RDFLib/rdflib) | 🛠 Tool | Assess | Foundational Python RDF / SPARQL library | 2.5k | 2026-09-23 |
+| [HelixDB/helix-foundry](https://github.com/HelixDB/helix-foundry) | 🛠 Tool | Assess | Agent-drafted enterprise ontology over company data, Palantir alternative | 2.4k | 2026-12-06 |
+| [openbkn-ai/bkn-foundry](https://github.com/openbkn-ai/bkn-foundry) | 🛠 Tool | Assess | Turns ontology business semantics into agent-executable runtime services | 2.1k | 2026-12-06 |
 | [protegeproject/protege](https://github.com/protegeproject/protege) | 🛠 Tool | Assess | Classic OWL ontology editor | 1.5k | 2026-09-25 |
 | [linkml/linkml](https://github.com/linkml/linkml) | 🛠 Tool | Assess | Define data models / ontologies in YAML, generate many schemas | 632 | 2026-09-25 |
 
@@ -106,11 +122,16 @@ Curated frontier technologies, engineering practices and tools that Origen follo
 
 | Project | Kind | Radar | Why we care | ⭐ | Last push |
 |---|---|---|---|---|---|
+| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 🛠 Tool | Assess | Turns codebases into queryable knowledge graphs for coding agents | 157.8k | 2026-12-06 |
+| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | 🛠 Tool | Assess | Cross-session persistent memory layer for coding agents | 122.0k | 2026-12-06 |
 | [HKUDS/LightRAG](https://github.com/HKUDS/LightRAG) | 🔭 Frontier | Assess | Lightweight GraphRAG with incremental updates | 39.9k | 2026-09-26 |
 | [microsoft/graphrag](https://github.com/microsoft/graphrag) | 🔭 Frontier | Assess | Knowledge-graph-based RAG | 36.1k | 2026-09-24 |
 | [getzep/graphiti](https://github.com/getzep/graphiti) | 🛠 Tool | Assess | Temporal knowledge graph, well suited for agent memory | 31.2k | 2026-09-26 |
 | [topoteretes/cognee](https://github.com/topoteretes/cognee) | 🛠 Tool | Assess | Knowledge-graph memory layer for agents | 31.0k | 2026-09-26 |
+| [semantica-agi/semantica](https://github.com/semantica-agi/semantica) | 🛠 Tool | Assess | Ontology-backed context graph with provenance for enterprise AI | 15.0k | 2026-12-06 |
 | [OpenSPG/KAG](https://github.com/OpenSPG/KAG) | 🔭 Frontier | Assess | Knowledge-augmented generation for logical reasoning QA | 9.1k | 2026-01-28 |
+| [deeplethe/utopia](https://github.com/deeplethe/utopia) | 🛠 Tool | Assess | Bitemporal ontology-based knowledge substrate for enterprise agents | 9.0k | 2026-12-07 |
+| [trustgraph-ai/trustgraph](https://github.com/trustgraph-ai/trustgraph) | 🛠 Tool | Assess | Ontology-driven hypergraph platform for governed agent retrieval | 3.5k | 2026-12-06 |
 
 <a id="vlm"></a>
 
@@ -141,6 +162,9 @@ Curated frontier technologies, engineering practices and tools that Origen follo
 |---|---|---|---|---|---|
 | [hiyouga/LlamaFactory](https://github.com/hiyouga/LlamaFactory) | 🛠 Tool | Assess | All-in-one LLM / VLM fine-tuning | 75.0k | 2026-09-14 |
 | [modelscope/ms-swift](https://github.com/modelscope/ms-swift) | 🛠 Tool | Assess | ModelScope LLM / multimodal training framework | 15.7k | 2026-09-26 |
+| [CVHub520/X-AnyLabeling](https://github.com/CVHub520/X-AnyLabeling) | 🛠 Tool | Assess | AI-assisted multimodal annotation using SAM and VLMs | 11.1k | 2026-11-26 |
+| [jingyaogong/minimind-v](https://github.com/jingyaogong/minimind-v) | 📐 Practice | Assess | Minimal from-scratch VLM training tutorial on consumer GPUs | 9.0k | 2026-10-27 |
+| [EvolvingLMMs-Lab/lmms-eval](https://github.com/EvolvingLMMs-Lab/lmms-eval) | 🛠 Tool | Assess | Unified reproducible evaluation toolkit for multimodal models | 4.5k | 2026-12-01 |
 | [open-compass/VLMEvalKit](https://github.com/open-compass/VLMEvalKit) | 🛠 Tool | Assess | VLM evaluation toolkit | 4.4k | 2026-09-24 |
 
 ### Papers & Resource Collections
@@ -148,6 +172,7 @@ Curated frontier technologies, engineering practices and tools that Origen follo
 | Project | Kind | Radar | Why we care | ⭐ | Last push |
 |---|---|---|---|---|---|
 | [BradyFU/Awesome-Multimodal-Large-Language-Models](https://github.com/BradyFU/Awesome-Multimodal-Large-Language-Models) | 🔭 Frontier | Assess | Tracks multimodal LLM papers | 18.0k | 2026-09-18 |
+| [jingyi0000/VLM_survey](https://github.com/jingyi0000/VLM_survey) | 🔭 Frontier | Assess | TPAMI survey index of VLMs for visual recognition tasks | 3.1k | 2026-11-16 |
 
 <a id="remote-sensing"></a>
 
@@ -167,8 +192,11 @@ Curated frontier technologies, engineering practices and tools that Origen follo
 
 | Project | Kind | Radar | Why we care | ⭐ | Last push |
 |---|---|---|---|---|---|
+| [obss/sahi](https://github.com/obss/sahi) | 🛠 Tool | Assess | Sliced inference for small objects in large imagery | 5.6k | 2026-12-07 |
 | [torchgeo/torchgeo](https://github.com/torchgeo/torchgeo) | 🛠 Tool | Assess | PyTorch geospatial datasets / samplers / models | 4.2k | 2026-09-25 |
 | [opengeos/segment-geospatial](https://github.com/opengeos/segment-geospatial) | 🛠 Tool | Assess | SAM for remote sensing image segmentation | 4.1k | 2026-09-21 |
+| [opengeos/geoai](https://github.com/opengeos/geoai) | 🛠 Tool | Assess | End-to-end deep learning toolkit for geospatial imagery | 3.5k | 2026-12-05 |
+| [azavea/raster-vision](https://github.com/azavea/raster-vision) | 🛠 Tool | Assess | End-to-end deep learning pipeline for satellite and aerial imagery | 2.2k | 2026-12-03 |
 | [open-mmlab/mmrotate](https://github.com/open-mmlab/mmrotate) 💤stale 1y+ | 🛠 Tool | Assess | Rotated object detection (common in remote sensing) | 2.2k | 2024-09-28 |
 
 ### Geospatial Data Infrastructure
@@ -176,7 +204,9 @@ Curated frontier technologies, engineering practices and tools that Origen follo
 | Project | Kind | Radar | Why we care | ⭐ | Last push |
 |---|---|---|---|---|---|
 | [OSGeo/gdal](https://github.com/OSGeo/gdal) | 🛠 Tool | Assess | The foundation of raster / vector data processing | 6.1k | 2026-09-22 |
+| [gee-community/geemap](https://github.com/gee-community/geemap) | 🛠 Tool | Assess | Python interface for interactive Earth Engine analysis | 4.1k | 2026-12-06 |
 | [opengeos/leafmap](https://github.com/opengeos/leafmap) | 🛠 Tool | Assess | Interactive map analysis in notebooks | 3.8k | 2026-09-21 |
+| [opengeos/RustGIS](https://github.com/opengeos/RustGIS) | 🛠 Tool | Assess | Fast cross-platform open-source desktop GIS in Rust | 3.3k | 2026-12-07 |
 | [rasterio/rasterio](https://github.com/rasterio/rasterio) | 🛠 Tool | Assess | Pythonic raster data I/O | 2.6k | 2026-09-26 |
 | [developmentseed/titiler](https://github.com/developmentseed/titiler) | 🛠 Tool | Assess | Dynamic tile server (COG / STAC) | 1.2k | 2026-09-23 |
 | [stac-utils/pystac](https://github.com/stac-utils/pystac) | 🛠 Tool | Assess | STAC spatiotemporal asset catalog standard | 464 | 2026-09-21 |
@@ -186,7 +216,10 @@ Curated frontier technologies, engineering practices and tools that Origen follo
 | Project | Kind | Radar | Why we care | ⭐ | Last push |
 |---|---|---|---|---|---|
 | [satellite-image-deep-learning/techniques](https://github.com/satellite-image-deep-learning/techniques) | 📐 Practice | Assess | Survey of deep learning techniques for satellite imagery | 10.3k | 2026-09-19 |
+| [sacridini/Awesome-Geospatial](https://github.com/sacridini/Awesome-Geospatial) | 📐 Practice | Assess | Comprehensive index of geospatial tools, libraries and data sources | 5.4k | 2026-11-18 |
+| [wenhwu/awesome-remote-sensing-change-detection](https://github.com/wenhwu/awesome-remote-sensing-change-detection) | 🔭 Frontier | Assess | Curated datasets and methods for remote sensing change detection | 2.4k | 2026-09-09 |
 | [Jack-bo1220/Awesome-Remote-Sensing-Foundation-Models](https://github.com/Jack-bo1220/Awesome-Remote-Sensing-Foundation-Models) | 🔭 Frontier | Assess | Remote sensing foundation model paper collection | 1.9k | 2026-05-07 |
+| [satellite-image-deep-learning/datasets](https://github.com/satellite-image-deep-learning/datasets) | 🔭 Frontier | Assess | Curated catalog of satellite imagery deep learning datasets | 1.2k | 2026-12-05 |
 
 <a id="knowledge-base"></a>
 
@@ -208,8 +241,14 @@ Curated frontier technologies, engineering practices and tools that Origen follo
 |---|---|---|---|---|---|
 | [microsoft/markitdown](https://github.com/microsoft/markitdown) | 🛠 Tool | Assess | Convert Office / PDF and more to Markdown | 187.1k | 2026-09-21 |
 | [PaddlePaddle/PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) | 🛠 Tool | Assess | Multilingual OCR and layout analysis | 90.2k | 2026-09-16 |
+| [unclecode/crawl4ai](https://github.com/unclecode/crawl4ai) | 🛠 Tool | Assess | Turns web pages into LLM-ready Markdown for RAG | 88.6k | 2026-11-30 |
 | [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | 🛠 Tool | Assess | PDF → Markdown with strong formula / table recognition | 80.7k | 2026-09-24 |
 | [docling-project/docling](https://github.com/docling-project/docling) | 🛠 Tool | Assess | IBM document parsing and conversion | 68.0k | 2026-09-25 |
+| [datalab-to/marker](https://github.com/datalab-to/marker) | 🛠 Tool | Assess | Fast, accurate PDF-to-Markdown conversion for RAG ingestion | 41.2k | 2026-12-04 |
+| [opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf) | 🛠 Tool | Assess | High-accuracy PDF parsing with bounding boxes for RAG | 30.4k | 2026-12-03 |
+| [datalab-to/surya](https://github.com/datalab-to/surya) | 🛠 Tool | Assess | Lightweight multilingual OCR and layout model for document parsing | 21.7k | 2026-12-04 |
+| [Unstructured-IO/unstructured](https://github.com/Unstructured-IO/unstructured) | 🛠 Tool | Assess | Widely used ETL for turning documents into LLM-ready data | 15.8k | 2026-12-06 |
+| [datalab-to/chandra](https://github.com/datalab-to/chandra) | 🔭 Frontier | Assess | SOTA OCR model for tables, forms and handwriting | 12.8k | 2026-12-04 |
 
 ### Vector Databases
 
@@ -225,6 +264,7 @@ Curated frontier technologies, engineering practices and tools that Origen follo
 | [open-webui/open-webui](https://github.com/open-webui/open-webui) | 🛠 Tool | Assess | Self-hosted AI chat + knowledge base UI | 153.2k | 2026-09-26 |
 | [Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm) | 🛠 Tool | Assess | All-in-one private knowledge base app | 66.5k | 2026-09-26 |
 | [labring/FastGPT](https://github.com/labring/FastGPT) | 🛠 Tool | Assess | Knowledge base QA + workflow orchestration | 29.7k | 2026-09-25 |
+| [yuezhiai/jonex](https://github.com/yuezhiai/jonex) | 🛠 Tool | Assess | Ontology-driven enterprise knowledge engine with multimodal parsing | 1.9k | 2026-12-04 |
 
 ### RAG Engineering Practices
 

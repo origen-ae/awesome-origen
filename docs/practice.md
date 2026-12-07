@@ -3,13 +3,18 @@
 
 [← Back to overview](../README.md) · [简体中文](practice.zh-CN.md)
 
-## Assess (6)
+## Assess (11)
 
 | Project | Category | Kind | Radar | Why we care | ⭐ | Last push |
 |---|---|---|---|---|---|---|
+| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | AI Native / AI Coding & Autonomous Agents | 📐 Practice | Assess | Agent skill curbing over-engineering in AI coding agents | 206.0k | 2026-11-22 |
+| [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | AI Native / Engineering Practices & Learning | 📐 Practice | Assess | Large runnable collection of agent and RAG app examples | 147.1k | 2026-12-05 |
+| [datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents) | AI Native / Engineering Practices & Learning | 📐 Practice | Assess | Systematic Chinese tutorial for building agents from scratch | 89.0k | 2026-12-06 |
 | [mlabonne/llm-course](https://github.com/mlabonne/llm-course) | AI Native / Engineering Practices & Learning | 📐 Practice | Assess | Structured LLM learning roadmap | 83.1k | 2026-02-05 |
 | [dair-ai/Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) | AI Native / Engineering Practices & Learning | 📐 Practice | Assess | Prompt / context engineering guide | 78.6k | 2026-03-11 |
 | [openai/openai-cookbook](https://github.com/openai/openai-cookbook) | AI Native / Engineering Practices & Learning | 📐 Practice | Assess | Official OpenAI engineering recipes | 76.2k | 2026-09-26 |
 | [anthropics/claude-cookbooks](https://github.com/anthropics/claude-cookbooks) | AI Native / Engineering Practices & Learning | 📐 Practice | Assess | Official Claude engineering recipes | 53.0k | 2026-09-24 |
 | [NirDiamant/RAG_Techniques](https://github.com/NirDiamant/RAG_Techniques) | Knowledge Bases & RAG / RAG Engineering Practices | 📐 Practice | Assess | Notebook collection of advanced RAG techniques | 29.6k | 2026-09-21 |
 | [satellite-image-deep-learning/techniques](https://github.com/satellite-image-deep-learning/techniques) | Remote Sensing & Geospatial / Papers & Resource Collections | 📐 Practice | Assess | Survey of deep learning techniques for satellite imagery | 10.3k | 2026-09-19 |
+| [jingyaogong/minimind-v](https://github.com/jingyaogong/minimind-v) | Vision-Language Models / Training, Fine-tuning & Evaluation | 📐 Practice | Assess | Minimal from-scratch VLM training tutorial on consumer GPUs | 9.0k | 2026-10-27 |
+| [sacridini/Awesome-Geospatial](https://github.com/sacridini/Awesome-Geospatial) | Remote Sensing & Geospatial / Papers & Resource Collections | 📐 Practice | Assess | Comprehensive index of geospatial tools, libraries and data sources | 5.4k | 2026-11-18 |
