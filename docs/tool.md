@@ -3,22 +3,31 @@
 
 [← Back to overview](../README.md) · [简体中文](tool.zh-CN.md)
 
-## Assess (47)
+## Assess (78)
 
 | Project | Category | Kind | Radar | Why we care | ⭐ | Last push |
 |---|---|---|---|---|---|---|
+| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | AI Native / AI Coding & Autonomous Agents | 🛠 Tool | Assess | DeepSeek's plugin-based open-source agent harness | 298.0k | 2026-12-17 |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | AI Native / AI Coding & Autonomous Agents | 🛠 Tool | Assess | Self-improving autonomous agent with memory and skills | 274.9k | 2026-12-21 |
+| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | Knowledge Bases & RAG / Document Parsing | 🛠 Tool | Assess | Turns web pages into LLM-ready Markdown for agents | 222.4k | 2026-12-20 |
 | [n8n-io/n8n](https://github.com/n8n-io/n8n) | AI Native / LLM App Platforms | 🛠 Tool | Assess | Workflow automation with built-in AI nodes | 206.0k | 2026-09-26 |
+| [stablyai/orca](https://github.com/stablyai/orca) | AI Native / AI Coding & Autonomous Agents | 🛠 Tool | Assess | Agent IDE for orchestrating fleets of coding agents | 198.9k | 2026-12-21 |
+| [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | AI Native / LLM App Platforms | 🛠 Tool | Assess | Pioneering autonomous agent platform with self-hostable workflow builder | 188.7k | 2026-12-20 |
 | [microsoft/markitdown](https://github.com/microsoft/markitdown) | Knowledge Bases & RAG / Document Parsing | 🛠 Tool | Assess | Convert Office / PDF and more to Markdown | 187.1k | 2026-09-21 |
 | [ollama/ollama](https://github.com/ollama/ollama) | AI Native / Inference & Serving | 🛠 Tool | Assess | Run local models with one command | 181.8k | 2026-09-25 |
+| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | Ontology & Knowledge Graphs / GraphRAG & Agent Memory | 🛠 Tool | Assess | Codebase knowledge graph as context for coding agents | 163.2k | 2026-12-20 |
 | [langgenius/dify](https://github.com/langgenius/dify) | AI Native / LLM App Platforms | 🛠 Tool | Assess | Visual LLM app / workflow platform | 157.2k | 2026-09-26 |
 | [open-webui/open-webui](https://github.com/open-webui/open-webui) | Knowledge Bases & RAG / Knowledge Base Apps | 🛠 Tool | Assess | Self-hosted AI chat + knowledge base UI | 153.2k | 2026-09-26 |
 | [anthropics/claude-code](https://github.com/anthropics/claude-code) | AI Native / AI Coding & Autonomous Agents | 🛠 Tool | Assess | Terminal AI coding agent with skill / hook / MCP extensibility | 148.2k | 2026-09-26 |
+| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | AI Native / AI Coding & Autonomous Agents | 🛠 Tool | Assess | Cross-session persistent memory for coding agents | 123.6k | 2026-12-21 |
 | [browser-use/browser-use](https://github.com/browser-use/browser-use) | AI Native / AI Coding & Autonomous Agents | 🛠 Tool | Assess | Lets agents operate a web browser | 116.4k | 2026-09-26 |
 | [vllm-project/vllm](https://github.com/vllm-project/vllm) | AI Native / Inference & Serving | 🛠 Tool | Assess | High-throughput LLM inference serving | 92.7k | 2026-09-26 |
 | [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | Knowledge Bases & RAG / RAG Engines & Frameworks | 🛠 Tool | Assess | RAG engine with deep document understanding | 91.3k | 2026-09-26 |
 | [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) | AI Native / MCP & Tool Ecosystem | 🛠 Tool | Assess | Official MCP reference server collection | 90.6k | 2026-09-22 |
 | [PaddlePaddle/PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) | Knowledge Bases & RAG / Document Parsing | 🛠 Tool | Assess | Multilingual OCR and layout analysis | 90.2k | 2026-09-16 |
+| [unclecode/crawl4ai](https://github.com/unclecode/crawl4ai) | Knowledge Bases & RAG / Document Parsing | 🛠 Tool | Assess | Turns web pages into LLM-ready Markdown for RAG ingestion | 89.2k | 2026-12-18 |
 | [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | AI Native / AI Coding & Autonomous Agents | 🛠 Tool | Assess | Open-source autonomous software engineering agent | 89.2k | 2026-09-26 |
+| [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) | AI Native / Observability, Evaluation & Gateways | 🛠 Tool | Assess | Context compression layer cutting agent token costs | 82.4k | 2026-12-20 |
 | [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | Knowledge Bases & RAG / Document Parsing | 🛠 Tool | Assess | PDF → Markdown with strong formula / table recognition | 80.7k | 2026-09-24 |
 | [hiyouga/LlamaFactory](https://github.com/hiyouga/LlamaFactory) | Vision-Language Models / Training, Fine-tuning & Evaluation | 🛠 Tool | Assess | All-in-one LLM / VLM fine-tuning | 75.0k | 2026-09-14 |
 | [docling-project/docling](https://github.com/docling-project/docling) | Knowledge Bases & RAG / Document Parsing | 🛠 Tool | Assess | IBM document parsing and conversion | 68.0k | 2026-09-25 |
@@ -29,25 +38,47 @@
 | [run-llama/llama_index](https://github.com/run-llama/llama_index) | Knowledge Bases & RAG / RAG Engines & Frameworks | 🛠 Tool | Assess | Data ingestion and retrieval framework | 52.3k | 2026-09-25 |
 | [milvus-io/milvus](https://github.com/milvus-io/milvus) | Knowledge Bases & RAG / Vector Databases | 🛠 Tool | Assess | Distributed vector database | 46.3k | 2026-09-26 |
 | [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | AI Native / Agent Frameworks & Orchestration | 🛠 Tool | Assess | Stateful, durable graph orchestration for agents | 42.3k | 2026-09-26 |
+| [datalab-to/marker](https://github.com/datalab-to/marker) | Knowledge Bases & RAG / Document Parsing | 🛠 Tool | Assess | Fast, accurate PDF-to-Markdown parsing for RAG ingestion | 41.3k | 2026-12-17 |
 | [sgl-project/sglang](https://github.com/sgl-project/sglang) | AI Native / Inference & Serving | 🛠 Tool | Assess | High-performance inference, strong structured output | 36.4k | 2026-09-26 |
 | [langfuse/langfuse](https://github.com/langfuse/langfuse) | AI Native / Observability, Evaluation & Gateways | 🛠 Tool | Assess | LLM tracing, evaluation and prompt management | 35.1k | 2026-09-26 |
 | [qdrant/qdrant](https://github.com/qdrant/qdrant) | Knowledge Bases & RAG / Vector Databases | 🛠 Tool | Assess | Vector database in Rust with strong filtered search | 34.8k | 2026-09-26 |
 | [getzep/graphiti](https://github.com/getzep/graphiti) | Ontology & Knowledge Graphs / GraphRAG & Agent Memory | 🛠 Tool | Assess | Temporal knowledge graph, well suited for agent memory | 31.2k | 2026-09-26 |
 | [topoteretes/cognee](https://github.com/topoteretes/cognee) | Ontology & Knowledge Graphs / GraphRAG & Agent Memory | 🛠 Tool | Assess | Knowledge-graph memory layer for agents | 31.0k | 2026-09-26 |
+| [opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf) | Knowledge Bases & RAG / Document Parsing | 🛠 Tool | Assess | High-accuracy PDF parsing with layout boxes for RAG | 30.7k | 2026-12-17 |
 | [labring/FastGPT](https://github.com/labring/FastGPT) | Knowledge Bases & RAG / Knowledge Base Apps | 🛠 Tool | Assess | Knowledge base QA + workflow orchestration | 29.7k | 2026-09-25 |
 | [openai/openai-agents-python](https://github.com/openai/openai-agents-python) | AI Native / Agent Frameworks & Orchestration | 🛠 Tool | Assess | Lightweight multi-agent framework; handoff / guardrail design worth studying | 29.7k | 2026-09-25 |
 | [deepset-ai/haystack](https://github.com/deepset-ai/haystack) | Knowledge Bases & RAG / RAG Engines & Frameworks | 🛠 Tool | Assess | Production-grade RAG / search pipelines | 26.6k | 2026-09-25 |
+| [datalab-to/surya](https://github.com/datalab-to/surya) | Knowledge Bases & RAG / Document Parsing | 🛠 Tool | Assess | Compact multilingual OCR and layout model for document parsing | 21.7k | 2026-12-17 |
+| [NVIDIA/Megatron-LM](https://github.com/NVIDIA/Megatron-LM) | Vision-Language Models / Training, Fine-tuning & Evaluation | 🛠 Tool | Assess | Industry-standard framework for large-scale multimodal model training | 18.8k | 2026-12-21 |
 | [neo4j/neo4j](https://github.com/neo4j/neo4j) | Ontology & Knowledge Graphs / Graph Databases & Triple Stores | 🛠 Tool | Assess | Mainstream property graph database | 17.3k | 2026-09-22 |
+| [Unstructured-IO/unstructured](https://github.com/Unstructured-IO/unstructured) | Knowledge Bases & RAG / Document Parsing | 🛠 Tool | Assess | Multi-format document ETL for LLM pipelines | 16.0k | 2026-12-20 |
 | [modelscope/ms-swift](https://github.com/modelscope/ms-swift) | Vision-Language Models / Training, Fine-tuning & Evaluation | 🛠 Tool | Assess | ModelScope LLM / multimodal training framework | 15.7k | 2026-09-26 |
+| [semantica-agi/semantica](https://github.com/semantica-agi/semantica) | Ontology & Knowledge Graphs / Ontology Modeling & Semantic Web | 🛠 Tool | Assess | Ontology-driven semantic layer with provenance for enterprise AI | 15.1k | 2026-12-14 |
+| [CVHub520/X-AnyLabeling](https://github.com/CVHub520/X-AnyLabeling) | Vision-Language Models / Training, Fine-tuning & Evaluation | 🛠 Tool | Assess | AI-assisted multimodal annotation for building vision training data | 11.2k | 2026-12-19 |
+| [deeplethe/utopia](https://github.com/deeplethe/utopia) | Ontology & Knowledge Graphs / GraphRAG & Agent Memory | 🛠 Tool | Assess | Bitemporal ontology-based knowledge substrate for trustworthy agent memory | 7.9k | 2026-12-21 |
 | [OSGeo/gdal](https://github.com/OSGeo/gdal) | Remote Sensing & Geospatial / Geospatial Data Infrastructure | 🛠 Tool | Assess | The foundation of raster / vector data processing | 6.1k | 2026-09-22 |
+| [Neywa-Labs/mlx-vlm](https://github.com/Neywa-Labs/mlx-vlm) | Vision-Language Models / Training, Fine-tuning & Evaluation | 🛠 Tool | Assess | Run and fine-tune VLMs locally on Apple Silicon | 6.0k | 2026-12-19 |
+| [obss/sahi](https://github.com/obss/sahi) | Remote Sensing & Geospatial / RS Deep Learning Tools | 🛠 Tool | Assess | Sliced inference for small objects in large satellite imagery | 5.7k | 2026-12-20 |
+| [EvolvingLMMs-Lab/lmms-eval](https://github.com/EvolvingLMMs-Lab/lmms-eval) | Vision-Language Models / Training, Fine-tuning & Evaluation | 🛠 Tool | Assess | Unified reproducible evaluation for multimodal models | 4.5k | 2026-12-16 |
 | [open-compass/VLMEvalKit](https://github.com/open-compass/VLMEvalKit) | Vision-Language Models / Training, Fine-tuning & Evaluation | 🛠 Tool | Assess | VLM evaluation toolkit | 4.4k | 2026-09-24 |
 | [torchgeo/torchgeo](https://github.com/torchgeo/torchgeo) | Remote Sensing & Geospatial / RS Deep Learning Tools | 🛠 Tool | Assess | PyTorch geospatial datasets / samplers / models | 4.2k | 2026-09-25 |
 | [opengeos/segment-geospatial](https://github.com/opengeos/segment-geospatial) | Remote Sensing & Geospatial / RS Deep Learning Tools | 🛠 Tool | Assess | SAM for remote sensing image segmentation | 4.1k | 2026-09-21 |
+| [gee-community/geemap](https://github.com/gee-community/geemap) | Remote Sensing & Geospatial / Geospatial Data Infrastructure | 🛠 Tool | Assess | Interactive Python toolkit for Google Earth Engine analysis | 4.1k | 2026-12-17 |
+| [off-grid-ai/OGAM](https://github.com/off-grid-ai/OGAM) | AI Native / Inference & Serving | 🛠 Tool | Assess | Fully offline multimodal AI on phones and Macs | 3.9k | 2026-12-20 |
 | [opengeos/leafmap](https://github.com/opengeos/leafmap) | Remote Sensing & Geospatial / Geospatial Data Infrastructure | 🛠 Tool | Assess | Interactive map analysis in notebooks | 3.8k | 2026-09-21 |
+| [trustgraph-ai/trustgraph](https://github.com/trustgraph-ai/trustgraph) | Ontology & Knowledge Graphs / GraphRAG & Agent Memory | 🛠 Tool | Assess | Ontology-driven GraphRAG and agent infrastructure on W3C standards | 3.6k | 2026-12-21 |
+| [opengeos/geoai](https://github.com/opengeos/geoai) | Remote Sensing & Geospatial / RS Deep Learning Tools | 🛠 Tool | Assess | End-to-end deep learning toolkit for remote sensing imagery | 3.5k | 2026-12-20 |
+| [opengeos/RustGIS](https://github.com/opengeos/RustGIS) | Remote Sensing & Geospatial / Geospatial Data Infrastructure | 🛠 Tool | Assess | Fast cross-platform open-source GIS written in Rust | 3.4k | 2026-12-21 |
+| [fabio-rovai/open-ontologies](https://github.com/fabio-rovai/open-ontologies) | Ontology & Knowledge Graphs / Ontology Modeling & Semantic Web | 🛠 Tool | Assess | Auditable plan-and-rollback changes for production OWL ontologies | 3.3k | 2026-12-20 |
+| [HelixDB/helix-foundry](https://github.com/HelixDB/helix-foundry) | Ontology & Knowledge Graphs / GraphRAG & Agent Memory | 🛠 Tool | Assess | Agent-built enterprise ontology graph with traceable, cited answers | 2.7k | 2026-12-20 |
 | [rasterio/rasterio](https://github.com/rasterio/rasterio) | Remote Sensing & Geospatial / Geospatial Data Infrastructure | 🛠 Tool | Assess | Pythonic raster data I/O | 2.6k | 2026-09-26 |
 | [RDFLib/rdflib](https://github.com/RDFLib/rdflib) | Ontology & Knowledge Graphs / Ontology Modeling & Semantic Web | 🛠 Tool | Assess | Foundational Python RDF / SPARQL library | 2.5k | 2026-09-23 |
+| [openbkn-ai/bkn-foundry](https://github.com/openbkn-ai/bkn-foundry) | Ontology & Knowledge Graphs / Ontology Modeling & Semantic Web | 🛠 Tool | Assess | Open ontology platform turning business semantics into runtime services | 2.5k | 2026-12-20 |
+| [azavea/raster-vision](https://github.com/azavea/raster-vision) | Remote Sensing & Geospatial / RS Deep Learning Tools | 🛠 Tool | Assess | End-to-end deep learning pipeline for satellite imagery | 2.3k | 2026-12-07 |
+| [yuezhiai/jonex](https://github.com/yuezhiai/jonex) | Knowledge Bases & RAG / Knowledge Base Apps | 🛠 Tool | Assess | Ontology-driven enterprise knowledge platform with multimodal parsing | 2.2k | 2026-12-17 |
 | [open-mmlab/mmrotate](https://github.com/open-mmlab/mmrotate) 💤stale 1y+ | Remote Sensing & Geospatial / RS Deep Learning Tools | 🛠 Tool | Assess | Rotated object detection (common in remote sensing) | 2.2k | 2024-09-28 |
 | [oxigraph/oxigraph](https://github.com/oxigraph/oxigraph) | Ontology & Knowledge Graphs / Graph Databases & Triple Stores | 🛠 Tool | Assess | Lightweight SPARQL graph database in Rust | 2.0k | 2026-09-24 |
+| [EtienneLescot/n8n-as-code](https://github.com/EtienneLescot/n8n-as-code) | AI Native / MCP & Tool Ecosystem | 🛠 Tool | Assess | Agent skills and GitOps for n8n workflows | 1.7k | 2026-12-19 |
 | [protegeproject/protege](https://github.com/protegeproject/protege) | Ontology & Knowledge Graphs / Ontology Modeling & Semantic Web | 🛠 Tool | Assess | Classic OWL ontology editor | 1.5k | 2026-09-25 |
 | [apache/jena](https://github.com/apache/jena) | Ontology & Knowledge Graphs / Graph Databases & Triple Stores | 🛠 Tool | Assess | Java semantic web framework + Fuseki triple store | 1.5k | 2026-09-23 |
 | [developmentseed/titiler](https://github.com/developmentseed/titiler) | Remote Sensing & Geospatial / Geospatial Data Infrastructure | 🛠 Tool | Assess | Dynamic tile server (COG / STAC) | 1.2k | 2026-09-23 |

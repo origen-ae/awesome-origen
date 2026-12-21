@@ -1,0 +1,40 @@
+- {repo: affaan-m/ECC, at: '2026-12-21', relevant: true, reason: 面向 Claude Code、Codex 等编程 Agent 的 harness 优化体系，关注度极高且持续活跃，是 AI 编程方向的代表性工程实践。}
+- {repo: azavea/raster-vision, at: '2026-12-21', relevant: true, reason: 'Mature, long-maintained framework covering the full geospatial deep learning workflow.'}
+- {repo: CVHub520/X-AnyLabeling, at: '2026-12-21', relevant: true, reason: 万星级成熟标注工具，持续接入最新视觉基础模型与 VLM，是视觉模型训练数据准备的代表性工具。}
+- {repo: datalab-to/chandra, at: '2026-12-21', relevant: true, reason: Datalab 出品的 VLM 型 OCR 模型，olmOCR 基准领先，是文档解析方向的前沿开源模型。}
+- {repo: datalab-to/marker, at: '2026-12-21', relevant: true, reason: 'Leading open-source document parser with strong benchmarks and wide adoption, central to RAG pipelines.'}
+- {repo: datalab-to/surya, at: '2026-12-21', relevant: true, reason: 文档 OCR、版面、阅读顺序与表格识别效果领先，是 marker 等解析管线的核心模型，属于文档解析方向的代表性工具。}
+- {repo: datawhalechina/hello-agents, at: '2026-12-21', relevant: true, reason: Datawhale 高星中文教程，覆盖 Agent 原理、范式、记忆、评估与 Agentic RL，学习价值高。}
+- {repo: deeplethe/utopia, at: '2026-12-21', relevant: true, reason: 把时间感知与本体放进底层，融合时序知识图谱、GraphRAG 和 Agent 记忆，可私有化部署，增长快且活跃维护。}
+- {repo: deepseek-ai/deepseek-harness, at: '2026-12-21', relevant: true, reason: DeepSeek 官方出品的开源 Agent harness，采用全插件架构，关注度极高，代表自主 Agent 方向的新动向（尚处开发者预览阶段）。}
+- {repo: DietrichGebert/ponytail, at: '2026-12-21', relevant: true, reason: 热度极高且附基准测试的编程 Agent 技能/规则集，代表了用 skill 约束 Agent 编码风格的工程实践。}
+- {repo: EtienneLescot/n8n-as-code, at: '2026-12-21', relevant: true, reason: 'Actively maintained, trending agent tooling bridging coding agents with n8n workflow automation.'}
+- {repo: EvolvingLMMs-Lab/lmms-eval, at: '2026-12-21', relevant: true, reason: 'Widely used, actively maintained standard toolkit for evaluating VLMs across image, video and audio benchmarks.'}
+- {repo: fabio-rovai/open-ontologies, at: '2026-12-21', relevant: true, reason: 本体工程里少见的变更管理工具，结合 SHACL、推理与 Lean 证明，并提供 MCP 接口，活跃且增长快。}
+- {repo: firecrawl/firecrawl, at: '2026-12-21', relevant: true, reason: 星数极高、可自托管的网页抓取与转 Markdown 工具，是 RAG 与 Agent 获取网页数据的主流选择。}
+- {repo: gee-community/geemap, at: '2026-12-21', relevant: true, reason: GEE 生态最主流的 Python 库，NASA 资助、长期活跃维护，是遥感数据分析的基础工具。}
+- {repo: Graphify-Labs/graphify, at: '2026-12-21', relevant: true, reason: Extremely popular tool applying knowledge graphs as agent context without vector stores.}
+- {repo: headroomlabs-ai/headroom, at: '2026-12-21', relevant: true, reason: 'Highly popular, actively maintained context-compression library/proxy that directly addresses LLM token costs, a core context-engineering concern.'}
+- {repo: HelixDB/helix-foundry, at: '2026-12-21', relevant: true, reason: 开源的 Palantir Foundry 式本体方案，用 Agent 从企业数据生成知识图谱并供 Agent 查询，活跃且有一定影响力。}
+- {repo: jingyaogong/minimind-v, at: '2026-12-21', relevant: true, reason: 近九千星的高质量教学项目，完整覆盖 VLM 结构、数据清洗、预训练与 SFT，适合理解 VLM 训练全流程。}
+- {repo: Neywa-Labs/mlx-vlm, at: '2026-12-21', relevant: true, reason: 'The de facto MLX package for VLM inference and fine-tuning on Mac, broad model coverage and active development.'}
+- {repo: NousResearch/hermes-agent, at: '2026-12-21', relevant: true, reason: Nous Research 出品、影响力巨大的自主 Agent，具备记忆、技能自生成与多端运行能力，属代表性项目。}
+- {repo: NVIDIA/Megatron-LM, at: '2026-12-21', relevant: true, reason: NVIDIA 维护的大模型分布式训练核心框架，支持多模态/VLM 预训练与后训练，影响力大；清单中没有更合适的训练分类，故归入 VLM 训练。}
+- {repo: obss/sahi, at: '2026-12-21', relevant: true, reason: 切片辅助推理被广泛用于遥感大图小目标检测，论文引用上千、兼容主流检测框架且持续维护，是遥感深度学习的常用工具。}
+- {repo: off-grid-ai/OGAM, at: '2026-12-21', relevant: true, reason: 'Popular, actively maintained on-device inference app showcasing edge LLM/VLM deployment, despite a paid Pro tier.'}
+- {repo: openbkn-ai/bkn-foundry, at: '2026-12-21', relevant: true, reason: 'Actively maintained open-source ontology platform backend (Palantir-style), clearly representative of ontology engineering for agents.'}
+- {repo: opendataloader-project/opendataloader-pdf, at: '2026-12-21', relevant: true, reason: 'Fast-rising, benchmark-leading open-source PDF parser targeted at RAG data preparation.'}
+- {repo: opengeos/geoai, at: '2026-12-21', relevant: true, reason: opengeos 出品，覆盖数据下载、训练、推理与 QGIS 集成，有 JOSS 论文与配套书籍，维护活跃。}
+- {repo: opengeos/RustGIS, at: '2026-12-21', relevant: true, reason: opengeos 出品，覆盖桌面、浏览器与移动端，可脚本化且支持 Python，是快速上升的新一代 GIS 基础工具。}
+- {repo: sacridini/Awesome-Geospatial, at: '2026-12-21', relevant: true, reason: 高星且持续维护的地理空间 awesome 清单，覆盖遥感、GIS、深度学习与数据源，适合作为资料合集收录。}
+- {repo: satellite-image-deep-learning/datasets, at: '2026-12-21', relevant: true, reason: 'Well-curated, actively updated reference list of remote sensing datasets.'}
+- {repo: semantica-agi/semantica, at: '2026-12-21', relevant: true, reason: 同时支持 RDF 与 LPG、W3C 标准和本体管理，增长迅速且维护活跃，是本体建模与语义层方向的代表性工具。}
+- {repo: Shubhamsaboo/awesome-llm-apps, at: '2026-12-21', relevant: true, reason: 收录上百个可直接运行的 Agent、技能与 RAG 示例，社区影响力大且每周更新，适合作为 LLM 应用开发的学习参考。}
+- {repo: Significant-Gravitas/AutoGPT, at: '2026-12-21', relevant: true, reason: 'Landmark, still actively maintained agent platform with huge influence; README is commercial-leaning but the self-hostable platform remains representative.'}
+- {repo: stablyai/orca, at: '2026-12-21', relevant: true, reason: 'Very popular, active open-source agent IDE that orchestrates Claude Code/Codex workers; representative of multi-agent coding tooling.'}
+- {repo: thedotmack/claude-mem, at: '2026-12-21', relevant: true, reason: 星数极高、迭代活跃，解决编程 Agent 会话间遗忘问题，支持多种主流编程 Agent。}
+- {repo: trustgraph-ai/trustgraph, at: '2026-12-21', relevant: true, reason: 将 OWL/RDF 本体与 GraphRAG、Agent 编排结合的开源全栈平台，活跃维护，契合本体与 GraphRAG 方向。}
+- {repo: unclecode/crawl4ai, at: '2026-12-21', relevant: true, reason: 近九万星的开源爬虫，README 虽在推云服务，但仓库本身是 Apache-2.0 可自托管的核心引擎，是 RAG 网页数据采集的事实标准。}
+- {repo: Unstructured-IO/unstructured, at: '2026-12-21', relevant: true, reason: 'Established, widely adopted document parsing and ETL library for RAG.'}
+- {repo: wenhwu/awesome-remote-sensing-change-detection, at: '2026-12-21', relevant: true, reason: 'Well-maintained, comprehensive awesome list for a key remote sensing task with recent datasets and foundation-model methods.'}
+- {repo: yuezhiai/jonex, at: '2026-12-21', relevant: true, reason: 'Active end-to-end enterprise knowledge base combining multimodal parsing, ontology compilation and GraphRAG; a rising representative KB application.'}
